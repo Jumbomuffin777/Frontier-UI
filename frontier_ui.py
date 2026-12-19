@@ -799,6 +799,8 @@ async def _owui_theme(__event_call__):
             "return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'})()")}}), 3)
         if isinstance(r, dict):
             r = r.get("result") or r.get("value") or r.get("data")
+            if not r:
+                return "dark"
         return "dark" if "dark" in str(r).lower() else "light"
     except Exception:
         return "dark"
