@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.5.0 — 2026-12-19
+**Readable widgets on dark themes.** Thanks to [@Mersid](https://github.com/Mersid) for issue #6 and
+[@rima-sayan](https://github.com/rima-sayan) for PR #7.
+
+- **Dark-theme fallback** (issue #6 by @Mersid, PR #7 by @rima-sayan): when Open WebUI answers the theme check without
+  a usable value, Frontier UI now falls back to dark instead of light, so widgets no longer show dark text on a dark
+  background. Fixed in both `frontier_ui.py` and the `src/` build parts, so a rebuild keeps the fix.
+- **Hermes port fixes** (PR #5 by [@Lawlietr](https://github.com/Lawlietr)): the verification checklist now looks for
+  the elements that actually render, and builds no longer crash on a brief TLS or connection hiccup.
+
 ## 1.4.0 — 2026-11-13
 **Frontier UI for Hermes Agent.** Thanks to [@Lawlietr](https://github.com/Lawlietr) for PR #4.
 
